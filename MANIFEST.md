@@ -2,10 +2,22 @@
 
 - `.gitignore`
 - `LICENSE`
+- `MANIFEST.md`
 - `README.md`
 - `docs/architecture/current-state.md`
 - `docs/architecture/decision-log.md`
 - `docs/architecture/target-architecture.md`
+- `docs/deep-dive/00-executive-brief-for-reviewers.md`
+- `docs/deep-dive/01-full-implementation-history.md`
+- `docs/deep-dive/02-hard-problems-and-failures.md`
+- `docs/deep-dive/03-unknowns-and-open-questions.md`
+- `docs/deep-dive/04-confidence-and-validation-plan.md`
+- `docs/deep-dive/05-architecture-options-matrix.md`
+- `docs/deep-dive/06-review-checklist.md`
+- `docs/deep-dive/07-public-export-boundary.md`
+- `docs/deep-dive/08-current-code-evidence-matrix.md`
+- `docs/deep-dive/09-draft-contracts.md`
+- `docs/deep-dive/10-external-review-prompt.md`
 - `docs/research/agent-worker-research-report.md`
 - `docs/research/direct-makar-bot-evaluation.md`
 - `docs/research/hermes-worker-findings.md`

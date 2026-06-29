@@ -82,3 +82,21 @@ docs/
 ## Status
 
 Документация собрана как snapshot архитектурного состояния на 2026-06-29.
+
+
+## Deep-dive additions
+
+Для максимально подробного архитектурного разбора добавлена секция:
+
+- [Executive Brief for Reviewers](docs/deep-dive/00-executive-brief-for-reviewers.md)
+- [Full Implementation History](docs/deep-dive/01-full-implementation-history.md)
+- [Hard Problems and Failures](docs/deep-dive/02-hard-problems-and-failures.md)
+- [Unknowns and Open Questions](docs/deep-dive/03-unknowns-and-open-questions.md)
+- [Confidence and Validation Plan](docs/deep-dive/04-confidence-and-validation-plan.md)
+- [Architecture Options Matrix](docs/deep-dive/05-architecture-options-matrix.md)
+- [Review Checklist](docs/deep-dive/06-review-checklist.md)
+- [Public Export Boundary](docs/deep-dive/07-public-export-boundary.md)
+
+- [Current Code Evidence Matrix](docs/deep-dive/08-current-code-evidence-matrix.md)
+- [Draft Contracts](docs/deep-dive/09-draft-contracts.md)
+- [External Review Prompt](docs/deep-dive/10-external-review-prompt.md)
