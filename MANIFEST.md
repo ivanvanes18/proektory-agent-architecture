@@ -1,0 +1,26 @@
+# Manifest
+
+- `.gitignore`
+- `LICENSE`
+- `README.md`
+- `docs/architecture/current-state.md`
+- `docs/architecture/decision-log.md`
+- `docs/architecture/target-architecture.md`
+- `docs/research/agent-worker-research-report.md`
+- `docs/research/direct-makar-bot-evaluation.md`
+- `docs/research/hermes-worker-findings.md`
+- `docs/roadmap/next-implementation-slices.md`
+- `docs/source-project-docs/HERMES_SKILL_INTEGRATION_PLAN.md`
+- `docs/source-project-docs/IMPLEMENTATION_PROGRESS.md`
+- `docs/source-project-docs/PRODUCT_PLAN_v1.md`
+- `docs/source-project-docs/SECURITY_BASELINE_v1.md`
+- `docs/source-project-docs/TEMPLATE_TO_QUESTIONNAIRE_MAP_v1.md`
+- `docs/source-project-docs/TESTING.md`
+- `docs/source-project-docs/docs__makar_runtime_contract.md`
+- `docs/source-project-docs/docs__plans__PROEKTORY_MODULE_ARCHITECTURE.md`
+- `docs/source-project-docs/docs__plans__PROEKTORY_PAYMENT_FLOW.md`
+- `docs/source-project-docs/docs__plans__PROEKTORY_VOR_OPERATOR_SKILL_SPEC.md`
+- `docs/source-project-docs/docs__plans__VOR_END_TO_END_ROADMAP.md`
+- `docs/source-project-docs/docs__plans__VOR_TRANSLATION_PRODUCT_CONTRACT.md`
+- `docs/source-project-docs/docs__plans__makar-operational-telemetry-plan.md`
+- `docs/source-project-docs/docs__superpowers__plans__2026-06-19-vor-product-shell.md`
